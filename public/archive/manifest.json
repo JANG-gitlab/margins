@@ -1,11 +1,11 @@
 [
-  { "type": "video", "src": "/archive/v/lain.mp4", "caption": "lain, layer 01" },
-  { "type": "video", "src": "/archive/v/evangelion-train.mp4", "caption": "evangelion, the train" },
-  { "type": "video", "src": "/archive/v/nhk.mp4", "caption": "welcome to the nhk" },
-  { "type": "video", "src": "/archive/v/battle-city.mp4", "caption": "battle city" },
-  { "type": "video", "src": "/archive/v/rain-drive.mp4", "caption": "night drive, rain" },
-  { "type": "video", "src": "/archive/v/popkill.mp4", "caption": "popkill, oh god why" },
-  { "type": "video", "src": "/archive/v/skate-zoo-1.mp4", "caption": "zoo york, mixtape" },
-  { "type": "video", "src": "/archive/v/windows-xp.mp4", "caption": "the living room pc" },
-  { "type": "video", "src": "/archive/v/skate-supreme-1.mp4", "caption": "supreme, nyc 95" }
+  { "type": "video", "src": "archive/v/lain.mp4", "caption": "lain, layer 01" },
+  { "type": "video", "src": "archive/v/evangelion-train.mp4", "caption": "evangelion, the train" },
+  { "type": "video", "src": "archive/v/nhk.mp4", "caption": "welcome to the nhk" },
+  { "type": "video", "src": "archive/v/battle-city.mp4", "caption": "battle city" },
+  { "type": "video", "src": "archive/v/rain-drive.mp4", "caption": "night drive, rain" },
+  { "type": "video", "src": "archive/v/popkill.mp4", "caption": "popkill, oh god why" },
+  { "type": "video", "src": "archive/v/skate-zoo-1.mp4", "caption": "zoo york, mixtape" },
+  { "type": "video", "src": "archive/v/windows-xp.mp4", "caption": "the living room pc" },
+  { "type": "video", "src": "archive/v/skate-supreme-1.mp4", "caption": "supreme, nyc 95" }
 ]

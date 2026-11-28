@@ -7,10 +7,10 @@ const MAX_ALIVE = 6;
 const MAX_WORDS = 18;
 
 const SOURCES = {
-  chat: '/img/doodles/chat.json',
-  rose: '/img/doodles/rose.json',
-  mains: '/img/doodles/mains.json',
-  perso: '/img/pochette-strokes.json',
+  chat: 'img/doodles/chat.json',
+  rose: 'img/doodles/rose.json',
+  mains: 'img/doodles/mains.json',
+  perso: 'img/pochette-strokes.json',
 };
 
 const RAW = {};

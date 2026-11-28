@@ -47,7 +47,7 @@ function listReleases() {
 }
 
 async function loadArchive() {
-  return (await fetch('/archive/manifest.json')).json();
+  return (await fetch('archive/manifest.json')).json();
 }
 
 async function main() {

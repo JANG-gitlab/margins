@@ -4,7 +4,7 @@ const BAR = 2.2;
 export async function createLyrics(box, onInk) {
   let cards = [];
   try {
-    cards = (await (await fetch('/lyrics.json')).json()).cards ?? [];
+    cards = (await (await fetch('lyrics.json')).json()).cards ?? [];
   } catch {
     cards = [];
   }

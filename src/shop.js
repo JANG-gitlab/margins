@@ -93,12 +93,12 @@ function photo(piece, className, src = PHOTOS[piece.id]?.worn, label = 'worn') {
 
 function cutout(piece) {
   const flat = el('span', { class: 'flat' });
-  const image = el('img', { src: `/img/cutouts/${piece.id}.webp`, alt: `${piece.name}, ${piece.kind}`, loading: 'lazy', decoding: 'async' });
+  const image = el('img', { src: `img/cutouts/${piece.id}.webp`, alt: `${piece.name}, ${piece.kind}`, loading: 'lazy', decoding: 'async' });
   flat.append(image);
   const print = PHOTOS[piece.id]?.print;
   if (!print) return { flat };
   const [art, box, tone, shear] = print;
-  flat.append(el('img', { class: 'blank', src: `/img/cutouts/${piece.id}-blank.webp`, alt: '', loading: 'lazy', decoding: 'async' }));
+  flat.append(el('img', { class: 'blank', src: `img/cutouts/${piece.id}-blank.webp`, alt: '', loading: 'lazy', decoding: 'async' }));
   let drawing = null;
   let wanted = false;
   return {

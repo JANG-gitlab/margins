@@ -1,4 +1,4 @@
-const MAIN_SOURCE = '/audio/loser.mp3';
+const MAIN_SOURCE = 'audio/loser.mp3';
 const MAIN_VIDEO = 'vaUPb5C8ExM';
 const FFT = 1024;
 

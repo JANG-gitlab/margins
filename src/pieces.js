@@ -106,12 +106,12 @@ export const PIECES = [
 ];
 
 export const PHOTOS = {
-  'mg-01': { print: ['perso', [0.2773, 0.1911, 0.4628, 0.789]], worn: '/img/worn/mg-01.webp', face: [0.475, 0.085, 0.055, 0.08], products: [['/img/products/mg-01-front.webp', 'front']] },
-  'mg-02': { print: ['chat', [0.5882, 0.241, 0.1137, 0.1951]], worn: '/img/worn/mg-02.webp', products: [['/img/products/mg-02-back.webp', 'back'], ['/img/products/mg-02-front.webp', 'front']] },
-  'mg-03': { print: ['rose', [0.7129, 0.1785, 0.2707, 0.7388], null, 0.35], worn: '/img/worn/mg-03.webp', face: [0.483, 0.075, 0.05, 0.08], products: [['/img/products/mg-03-front.webp', 'front']] },
-  'mg-04': { print: ['perso', [0.575, 0.4051, 0.0848, 0.1041]], worn: '/img/worn/mg-04.webp', face: [0.495, 0.13, 0.055, 0.15], products: [['/img/products/mg-04-front.webp', 'front'], ['/img/products/mg-04-hood.webp', 'hood lining']] },
-  'mg-05': { worn: '/img/worn/mg-05.webp', face: [0.488, 0.065, 0.052, 0.085], products: [['/img/products/mg-05-front.webp', 'front']] },
-  'mg-06': { print: ['L', [0.41, 0.56, 0.23, 0.3], 'dark'], worn: '/img/worn/mg-06.jpg', face: [0.3, 0.33, 0.33, 0.17], square: true, products: [['/img/products/mg-06-front.webp', 'front'], ['/img/products/mg-06-detail.webp', 'detail']] },
+  'mg-01': { print: ['perso', [0.2773, 0.1911, 0.4628, 0.789]], worn: 'img/worn/mg-01.webp', face: [0.475, 0.085, 0.055, 0.08], products: [['img/products/mg-01-front.webp', 'front']] },
+  'mg-02': { print: ['chat', [0.5882, 0.241, 0.1137, 0.1951]], worn: 'img/worn/mg-02.webp', products: [['img/products/mg-02-back.webp', 'back'], ['img/products/mg-02-front.webp', 'front']] },
+  'mg-03': { print: ['rose', [0.7129, 0.1785, 0.2707, 0.7388], null, 0.35], worn: 'img/worn/mg-03.webp', face: [0.483, 0.075, 0.05, 0.08], products: [['img/products/mg-03-front.webp', 'front']] },
+  'mg-04': { print: ['perso', [0.575, 0.4051, 0.0848, 0.1041]], worn: 'img/worn/mg-04.webp', face: [0.495, 0.13, 0.055, 0.15], products: [['img/products/mg-04-front.webp', 'front'], ['img/products/mg-04-hood.webp', 'hood lining']] },
+  'mg-05': { worn: 'img/worn/mg-05.webp', face: [0.488, 0.065, 0.052, 0.085], products: [['img/products/mg-05-front.webp', 'front']] },
+  'mg-06': { print: ['L', [0.41, 0.56, 0.23, 0.3], 'dark'], worn: 'img/worn/mg-06.jpg', face: [0.3, 0.33, 0.33, 0.17], square: true, products: [['img/products/mg-06-front.webp', 'front'], ['img/products/mg-06-detail.webp', 'detail']] },
 };
 
 export const byId = (id) => PIECES.find((piece) => piece.id === id);

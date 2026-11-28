@@ -31,7 +31,7 @@ function eyeLines(state, w, h) {
 }
 
 export async function createHero(host) {
-  const strokes = await (await fetch('/img/pochette-strokes.json')).json();
+  const strokes = await (await fetch('img/pochette-strokes.json')).json();
   let state = STATES.poster;
 
   const pen = Math.max(1.1, host.offsetWidth / 320);
