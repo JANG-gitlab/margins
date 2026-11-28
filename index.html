@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>margins. UNIQLO and retardead</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="margins., a capsule collection by UNIQLO and retardead. Student project.">
+  <link rel="preload" href="/fonts/iknowaghost.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+  <script>history.scrollRestoration = 'manual';</script>
+</head>
+<body class="locked">
+  <svg class="defs" width="0" height="0" aria-hidden="true">
+    <defs>
+      <filter id="chalk" x="-4%" y="-4%" width="108%" height="108%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" result="d"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="m"/>
+        <feComposite in="d" in2="m" operator="in"/>
+      </filter>
+      <filter id="chalk-text" x="-2%" y="-4%" width="104%" height="108%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="5" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" result="d"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.5" result="m"/>
+        <feComposite in="d" in2="m" operator="in"/>
+      </filter>
+      <filter id="boil" x="-4%" y="-4%" width="108%" height="108%">
+        <feTurbulence id="boil-noise" type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="m"/>
+        <feComposite in="d" in2="m" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <canvas id="paper"></canvas>
+  <div id="yt"></div>
+
+  <header id="nav" class="later" hidden>
+    <a class="brand" href="#hero">margins.<small>UNIQLO and retardead</small></a>
+    <nav aria-label="main">
+      <a href="#collection">collection</a>
+      <a href="#story">story</a>
+      <button type="button" class="open-bag">bag (<span class="bag-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="ink" aria-hidden="true"></div>
+    <section id="hero" data-effort="0">
+      <div id="pochette" role="img" aria-label="Loser cover art, a face drawn in white chalk on black"></div>
+      <button id="play" type="button" aria-label="Start the site and the song"></button>
+      <div class="advisory later" hidden aria-label="Parental Advisory, Explicit Content" data-scribble="box">
+        <span>PARENTAL</span>
+        <span class="band" data-scribble="fill">ADVISORY</span>
+        <span>EXPLICIT CONTENT</span>
+      </div>
+      <div class="hero-title later" hidden>
+        <h1 data-write>margins.</h1>
+        <p data-write>UNIQLO and retardead</p>
+        <a class="see" href="#collection" data-scribble="underline">see the collection</a>
+        <p class="disclaimer">student project, not commissioned by UNIQLO or retardead</p>
+      </div>
+    </section>
+
+    <section id="story" data-effort="1">
+      <article class="journal beat" data-scribble="box">
+        <p class="date" data-scribble="circle">drops feb 12, 2027</p>
+        <h2 data-write data-scribble="underline">margins.</h2>
+        <p data-write>Everybody has a notebook with more drawings in the margins than notes in the middle. retardead's covers come from that exact page: chalk white doodles on lined paper, drawn while <span data-scribble="strike">listening</span> <span class="fix">not listening</span>.</p>
+        <p data-write>UNIQLO makes the clothes you actually wear to class and to bed: plain tees, a hoodie, something to sleep in. margins. puts the doodles where they belong, on the inside and in the corners, never all over.</p>
+        <p data-write>Six pieces. Each one hides ruled notebook paper somewhere: the neck tape, the hood, the waistband.</p>
+      </article>
+      <dl class="fiche">
+        <div><dt>for</dt><dd>15 to 24, class and late nights</dd></div>
+        <div><dt>pieces</dt><dd data-scribble="underline">6</dd></div>
+        <div><dt>from</dt><dd>€12.90</dd></div>
+        <div><dt>drop</dt><dd data-scribble="circle">feb 12, 2027</dd></div>
+        <div><dt>music</dt><dd>Loser, retardead feat. dead77v</dd></div>
+        <div><dt>UNIQLO</dt><dd>the basics, the fit, the price</dd></div>
+        <div><dt>retardead</dt><dd>the drawings, the room, the songs</dd></div>
+      </dl>
+    </section>
+
+    <section id="collection" data-effort="2">
+      <h2 data-write data-scribble="underline">the collection</h2>
+      <p data-write>six pieces, drawn before they were sewn. pick one to see it up close.</p>
+      <ul class="pieces" id="pieces"></ul>
+    </section>
+
+    <section id="archive" data-effort="2">
+      <div class="sticky">
+        <div class="room" data-room="desk">
+          <img class="sharp" src="/img/chambre-bureau.jpg" alt="A teenage bedroom at night, a CRT TV switched on over the desk, an open notebook in front">
+          <img class="soft book" src="/img/chambre-bureau-flou.jpg" alt="">
+          <img class="soft tv" src="/img/chambre-bureau-flou.jpg" alt="">
+        </div>
+        <div class="room" data-room="tv" hidden>
+          <img class="sharp" src="/img/chambre-tele.jpg" alt="The CRT TV up close">
+        </div>
+        <h2 class="archive-title" data-write data-scribble="underline">what he watched</h2>
+        <p class="archive-hint" data-write>click a channel</p>
+      </div>
+    </section>
+
+  </main>
+
+  <aside id="paroles" aria-live="off" hidden></aside>
+  <div id="player" hidden></div>
+
+  <div id="toast" role="status" hidden>
+    <span>added: <span class="what"></span></span>
+    <button type="button" class="open-bag">see bag</button>
+  </div>
+
+  <dialog id="fiche" aria-labelledby="fiche-title">
+    <div class="sheet"></div>
+  </dialog>
+
+  <dialog id="bag" aria-label="your bag">
+    <div class="drawer">
+      <button type="button" class="close">close</button>
+      <h2>your bag</h2>
+      <p class="empty">your bag is empty. <a href="#collection">see the collection</a></p>
+      <ul class="lines"></ul>
+      <p class="sum">total <span class="total">€0.00</span></p>
+      <button type="button" class="checkout cta">checkout</button>
+      <p class="note" hidden>This is a student demo. Nothing is sold and nothing is charged.</p>
+    </div>
+  </dialog>
+
+  <div class="raw">
+    <img class="tear" src="/img/dechirure.jpg" alt="">
+    <footer id="footer">
+      <h2>margins. UNIQLO and retardead</h2>
+      <form id="signup" novalidate>
+        <p><label for="email">Get told when it drops, feb 12, 2027</label></p>
+        <p><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"> <button type="submit">notify me</button></p>
+        <p><output for="email" aria-live="polite"></output></p>
+      </form>
+      <h3>Listen</h3>
+      <ul>
+        <li><a href="https://www.youtube.com/channel/UCkFqsdEXzVBV0lq025my1RQ">retardead - Topic on YouTube</a></li>
+        <li><a href="https://youtu.be/vaUPb5C8ExM">Loser on YouTube</a></li>
+        <li><a href="https://open.spotify.com/search/retardead">retardead on Spotify (search)</a></li>
+        <li><a href="https://soundcloud.com/search?q=retardead">retardead on SoundCloud (search)</a></li>
+      </ul>
+      <h3>Other releases</h3>
+      <ul id="footer-tracks"></ul>
+      <h3>About</h3>
+      <p>A student project, BUT MMI, IUT de Blois, 2026-2027. Not commissioned by, affiliated with or endorsed by UNIQLO or retardead. Nothing is sold.</p>
+      <ul>
+        <li><a href="https://jeanf.alwaysdata.net">Jean's portfolio</a></li>
+      </ul>
+      <p>Last modified: never finished.</p>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
